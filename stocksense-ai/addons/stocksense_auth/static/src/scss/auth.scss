@@ -1,0 +1,24 @@
+.o_stocksense_auth {
+  min-height: 70vh;
+  background: #f6f7f3;
+
+  .auth-card {
+    max-width: 460px;
+    padding: 2.25rem;
+    border: 1px solid #dfe7e2;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 12px 32px rgba(16, 71, 54, 0.08);
+  }
+
+  .auth-brand {
+    color: #0f6b50;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-primary {
+    border-color: #0f6b50;
+    background: #0f6b50;
+  }
+}

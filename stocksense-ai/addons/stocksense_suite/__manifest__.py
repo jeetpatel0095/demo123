@@ -4,7 +4,7 @@
  'category': 'Inventory/Inventory',
  'author': 'StockSense AI Contributors',
  'license': 'LGPL-3',
- 'depends': ['stocksense_dashboard', 'stocksense_website'],
+ 'depends': ['stocksense_dashboard', 'stocksense_website', 'stocksense_auth'],
  'data': [],
  'installable': True,
  'application': True}

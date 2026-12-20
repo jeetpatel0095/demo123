@@ -1,0 +1,28 @@
+<odoo>
+    <record id="view_stocksense_security_event_tree" model="ir.ui.view">
+        <field name="name">stocksense.security.event.list</field>
+        <field name="model">stocksense.security.event</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="create_date"/>
+                <field name="event_type"/>
+                <field name="outcome"/>
+                <field name="user_id"/>
+                <field name="company_id"/>
+                <field name="detail"/>
+                <field name="ip_address"/>
+            </list>
+        </field>
+    </record>
+    <record id="action_stocksense_security_events" model="ir.actions.act_window">
+        <field name="name">Security Events</field>
+        <field name="res_model">stocksense.security.event</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_stocksense_security_events"
+              name="Security Events"
+              parent="stocksense_core.menu_stocksense_root"
+              action="action_stocksense_security_events"
+              groups="base.group_system"
+              sequence="90"/>
+</odoo>

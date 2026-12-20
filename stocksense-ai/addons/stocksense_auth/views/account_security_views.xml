@@ -1,0 +1,36 @@
+<odoo>
+    <template id="account_security_page" name="StockSense Account Security">
+        <t t-call="website.layout">
+            <div id="wrap" class="o_stocksense_auth">
+                <main class="container py-5">
+                    <section class="auth-card mx-auto">
+                        <p class="auth-brand">StockSense AI</p>
+                        <h1>Account security</h1>
+                        <div class="list-group my-4">
+                            <a class="list-group-item list-group-item-action" href="/my/account">Account settings</a>
+                            <a class="list-group-item list-group-item-action" href="/my/security">Two-factor authentication</a>
+                            <a class="list-group-item list-group-item-action" href="/web/session/logout">Log out</a>
+                        </div>
+                        <form action="/stocksense/security/change-password" method="post">
+                            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                            <h2 class="h4">Change password</h2>
+                            <div class="mb-3">
+                                <label class="form-label" for="old-password">Current password</label>
+                                <input id="old-password" class="form-control" type="password" name="old_password" autocomplete="current-password" required="required"/>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="new-password">New password</label>
+                                <input id="new-password" class="form-control" type="password" name="new_password" minlength="12" autocomplete="new-password" required="required"/>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label" for="confirm-new-password">Confirm new password</label>
+                                <input id="confirm-new-password" class="form-control" type="password" name="confirm_password" minlength="12" autocomplete="new-password" required="required"/>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Change password</button>
+                        </form>
+                    </section>
+                </main>
+            </div>
+        </t>
+    </template>
+</odoo>

@@ -6,6 +6,6 @@ down:
 logs:
 	docker compose logs -f odoo
 test:
-	python -m unittest discover -s ml_engine/tests -v
+	PYTHONPATH=ml_engine/src python -m unittest discover -s ml_engine/tests -v
 validate:
 	python scripts/validate_repository.py

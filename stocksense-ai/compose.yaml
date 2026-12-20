@@ -21,7 +21,8 @@ services:
       HOST: db
       USER: odoo
       PASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
-    command: ["odoo", "--admin-passwd=${ODOO_MASTER_PASSWORD:?Set ODOO_MASTER_PASSWORD in .env}"]
+      ODOO_MASTER_PASSWORD: "${ODOO_MASTER_PASSWORD:?Set ODOO_MASTER_PASSWORD in .env}"
+    command: []
     ports:
       - "127.0.0.1:8069:8069"
     volumes:

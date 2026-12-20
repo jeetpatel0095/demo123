@@ -70,7 +70,7 @@ PowerShell equivalent: `Get-Content -Raw scripts/load_demo_data.py | docker comp
 python -m venv .venv
 # Activate the virtual environment for your shell.
 python -m pip install -r requirements-dev.txt
-python -m unittest discover -s ml_engine/tests -v
+PYTHONPATH=ml_engine/src python -m unittest discover -s ml_engine/tests -v
 python scripts/validate_repository.py
 ruff check addons ml_engine scripts
 ```
