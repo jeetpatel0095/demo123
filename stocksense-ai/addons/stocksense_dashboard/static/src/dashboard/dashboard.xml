@@ -1,0 +1,14 @@
+<templates xml:space="preserve">
+    <t t-name="stocksense_dashboard.Dashboard">
+        <section class="o_stocksense_dashboard p-4">
+            <h1>Inventory intelligence</h1>
+            <p>Planning records across your active companies.</p>
+            <p t-if="state.error" class="alert alert-warning">Metrics unavailable. Check your permissions and try again.</p>
+            <div t-else="" class="row g-3">
+                <div class="col-md-4"><article><span>Ready forecasts</span><strong t-esc="state.forecasts"/></article></div>
+                <div class="col-md-4"><article><span>Shortage risk records</span><strong t-esc="state.shortages"/></article></div>
+                <div class="col-md-4"><article><span>Purchase recommendations</span><strong t-esc="state.recommendations"/></article></div>
+            </div>
+        </section>
+    </t>
+</templates>

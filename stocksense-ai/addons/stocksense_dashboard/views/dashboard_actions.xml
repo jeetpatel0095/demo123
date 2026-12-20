@@ -1,0 +1,7 @@
+<odoo>
+    <record id="action_stocksense_dashboard" model="ir.actions.client">
+        <field name="name">StockSense Dashboard</field>
+        <field name="tag">stocksense.dashboard</field>
+    </record>
+    <menuitem id="menu_dashboard" parent="stocksense_core.menu_stocksense_root" name="Overview" action="action_stocksense_dashboard" sequence="1" groups="stocksense_core.group_stocksense_user"/>
+</odoo>

@@ -1,0 +1,25 @@
+<odoo>
+    <template id="landing_page" name="StockSense AI">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure o_stocksense_site">
+                <section class="ss_hero">
+                    <div class="container py-5">
+                        <p class="ss_brand">StockSense AI</p>
+                        <h1>Predict smarter.<br/>Stock better.</h1>
+                        <p class="lead">Demand forecasting and inventory planning for growing businesses, built on Odoo.</p>
+                        <a class="btn btn-light btn-lg" href="/web">Open workspace</a>
+                    </div>
+                </section>
+                <section class="container py-5">
+                    <h2>Plan your next purchase with confidence.</h2>
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-4"><article><h3>Demand forecasting</h3><p>Learn from daily sales history and compare forecasts against a simple baseline.</p></article></div>
+                        <div class="col-md-4"><article><h3>Stock risk</h3><p>Compare forecast demand with usable stock, expected receipts and a safety buffer.</p></article></div>
+                        <div class="col-md-4"><article><h3>Purchase planning</h3><p>Review recommended quantities before creating purchase orders in Odoo.</p></article></div>
+                    </div>
+                    <p class="mt-4 text-muted">Development starter: forecasts use entered history and stock snapshots; purchasing remains a manual review.</p>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

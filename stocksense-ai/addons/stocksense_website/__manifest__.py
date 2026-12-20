@@ -1,0 +1,11 @@
+{'name': 'StockSense AI: Public Website',
+ 'version': '19.0.1.0.0',
+ 'summary': 'Public Website',
+ 'category': 'Inventory/Inventory',
+ 'author': 'StockSense AI Contributors',
+ 'license': 'LGPL-3',
+ 'depends': ['website'],
+ 'data': ['views/website_templates.xml'],
+ 'installable': True,
+ 'application': False,
+ 'assets': {'web.assets_frontend': ['stocksense_website/static/src/scss/website.scss']}}

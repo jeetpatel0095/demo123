@@ -1,0 +1,12 @@
+{'name': 'StockSense AI: Inventory Risk',
+ 'version': '19.0.1.0.0',
+ 'summary': 'Inventory Risk',
+ 'category': 'Inventory/Inventory',
+ 'author': 'StockSense AI Contributors',
+ 'license': 'LGPL-3',
+ 'depends': ['stocksense_forecasting'],
+ 'data': ['security/ir.model.access.csv',
+          'security/company_rules.xml',
+          'views/inventory_risk_views.xml'],
+ 'installable': True,
+ 'application': False}

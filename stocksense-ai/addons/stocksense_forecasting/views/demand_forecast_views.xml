@@ -1,0 +1,18 @@
+<odoo>
+        <record id="view_demand_forecast_list" model="ir.ui.view">
+            <field name="name">stocksense.demand.forecast.list</field>
+            <field name="model">stocksense.demand.forecast</field>
+            <field name="arch" type="xml"><list><field name="company_id"/><field name="product_id"/><field name="horizon_days"/><field name="as_of_date"/><field name="predicted_quantity"/><field name="validation_mae"/><field name="baseline_mae"/><field name="model_name"/><field name="state"/></list></field>
+        </record>
+        <record id="view_demand_forecast_form" model="ir.ui.view">
+            <field name="name">stocksense.demand.forecast.form</field>
+            <field name="model">stocksense.demand.forecast</field>
+            <field name="arch" type="xml"><form><header><button name="action_generate_forecast" type="object" string="Generate Forecast" class="oe_highlight" groups="stocksense_core.group_stocksense_manager"/></header><sheet><group><field name="company_id"/><field name="product_id"/><field name="horizon_days"/><field name="as_of_date"/><field name="predicted_quantity"/><field name="validation_mae"/><field name="baseline_mae"/><field name="model_name"/><field name="state"/></group></sheet></form></field>
+        </record>
+        <record id="action_demand_forecast" model="ir.actions.act_window">
+            <field name="name">Demand Forecasts</field>
+            <field name="res_model">stocksense.demand.forecast</field>
+            <field name="view_mode">list,form</field>
+        </record>
+        <menuitem id="menu_demand_forecast" name="Demand Forecasts" parent="stocksense_core.menu_stocksense_root" action="action_demand_forecast" sequence="20" groups="stocksense_core.group_stocksense_user"/>
+    </odoo>

@@ -1,0 +1,10 @@
+{'name': 'StockSense AI: Core',
+ 'version': '19.0.1.0.0',
+ 'summary': 'Core',
+ 'category': 'Inventory/Inventory',
+ 'author': 'StockSense AI Contributors',
+ 'license': 'LGPL-3',
+ 'depends': ['stock'],
+ 'data': ['security/stocksense_groups.xml', 'views/stocksense_menus.xml'],
+ 'installable': True,
+ 'application': False}

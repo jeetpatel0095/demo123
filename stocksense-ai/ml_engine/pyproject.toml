@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stocksense-ml"
+version = "0.1.0"
+description = "Independent demand forecasting and replenishment calculations"
+requires-python = ">=3.11"
+dependencies = ["scikit-learn>=1.5,<2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

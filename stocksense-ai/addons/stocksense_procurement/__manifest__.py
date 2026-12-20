@@ -1,0 +1,12 @@
+{'name': 'StockSense AI: Purchasing Recommendations',
+ 'version': '19.0.1.0.0',
+ 'summary': 'Purchasing Recommendations',
+ 'category': 'Inventory/Inventory',
+ 'author': 'StockSense AI Contributors',
+ 'license': 'LGPL-3',
+ 'depends': ['stocksense_inventory', 'purchase_stock'],
+ 'data': ['security/ir.model.access.csv',
+          'security/company_rules.xml',
+          'views/purchase_recommendation_views.xml'],
+ 'installable': True,
+ 'application': False}

@@ -1,0 +1,18 @@
+<odoo>
+        <record id="view_inventory_risk_list" model="ir.ui.view">
+            <field name="name">stocksense.inventory.risk.list</field>
+            <field name="model">stocksense.inventory.risk</field>
+            <field name="arch" type="xml"><list><field name="company_id"/><field name="forecast_id"/><field name="product_id"/><field name="on_hand"/><field name="incoming"/><field name="safety_stock"/><field name="suggested_quantity"/><field name="risk_level"/></list></field>
+        </record>
+        <record id="view_inventory_risk_form" model="ir.ui.view">
+            <field name="name">stocksense.inventory.risk.form</field>
+            <field name="model">stocksense.inventory.risk</field>
+            <field name="arch" type="xml"><form><sheet><group><field name="company_id"/><field name="forecast_id"/><field name="product_id"/><field name="on_hand"/><field name="incoming"/><field name="safety_stock"/><field name="suggested_quantity"/><field name="risk_level"/></group></sheet></form></field>
+        </record>
+        <record id="action_inventory_risk" model="ir.actions.act_window">
+            <field name="name">Inventory Risks</field>
+            <field name="res_model">stocksense.inventory.risk</field>
+            <field name="view_mode">list,form</field>
+        </record>
+        <menuitem id="menu_inventory_risk" name="Inventory Risks" parent="stocksense_core.menu_stocksense_root" action="action_inventory_risk" sequence="30" groups="stocksense_core.group_stocksense_user"/>
+    </odoo>

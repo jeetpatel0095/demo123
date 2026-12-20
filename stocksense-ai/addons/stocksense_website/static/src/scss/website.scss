@@ -1,0 +1,8 @@
+.o_stocksense_site {
+    .ss_hero { background: #123b30; color: #fff; padding: clamp(2rem, 6vw, 6rem) 0; }
+    .ss_brand { color: #a9e3c5; font-weight: 700; letter-spacing: .04em; }
+    h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 750; line-height: 1.05; color: #fff; }
+    .lead { max-width: 36rem; margin: 1.5rem 0; }
+    article { padding: 1.5rem; border: 1px solid #dce8e1; border-radius: 12px; height: 100%; }
+    h3 { font-size: 1.25rem; }
+}

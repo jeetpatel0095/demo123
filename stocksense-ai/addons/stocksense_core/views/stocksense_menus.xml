@@ -1,0 +1,3 @@
+<odoo>
+    <menuitem id="menu_stocksense_root" name="StockSense AI" sequence="55" groups="group_stocksense_user"/>
+</odoo>

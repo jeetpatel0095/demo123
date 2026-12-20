@@ -1,0 +1,10 @@
+{'name': 'StockSense AI: Complete Suite',
+ 'version': '19.0.1.0.0',
+ 'summary': 'Complete Suite',
+ 'category': 'Inventory/Inventory',
+ 'author': 'StockSense AI Contributors',
+ 'license': 'LGPL-3',
+ 'depends': ['stocksense_dashboard', 'stocksense_website'],
+ 'data': [],
+ 'installable': True,
+ 'application': True}

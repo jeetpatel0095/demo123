@@ -1,0 +1,13 @@
+{'name': 'StockSense AI: Analytics Dashboard',
+ 'version': '19.0.1.0.0',
+ 'summary': 'Analytics Dashboard',
+ 'category': 'Inventory/Inventory',
+ 'author': 'StockSense AI Contributors',
+ 'license': 'LGPL-3',
+ 'depends': ['stocksense_procurement', 'web'],
+ 'data': ['views/dashboard_actions.xml'],
+ 'installable': True,
+ 'application': False,
+ 'assets': {'web.assets_backend': ['stocksense_dashboard/static/src/dashboard/dashboard.js',
+                                   'stocksense_dashboard/static/src/dashboard/dashboard.xml',
+                                   'stocksense_dashboard/static/src/dashboard/dashboard.scss']}}
